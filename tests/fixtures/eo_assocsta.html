@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<title>クイック設定Web</title>
+<script type="text/javascript">
+// スクリプトの中身は読まないことを確かめるためのダミー
+var sample = "5GHz テスト / dummy-ssid 00:00:00:00:00:00(should-be-ignored)";
+</script>
+</head>
+<body>
+<div id="header">
+<ul>
+<li>つなぐだけネットスタート設定済<br/>認証ID : XXXXXXXXXX</li>
+<li><a href="javascript:logout_click();">ログアウト</a></li>
+</ul>
+<form name="logout" method="post" action="/cgi-bin/gui/;stok=0123456789abcdef0123456789abcdef/adm/logout"></form>
+</div>
+<div id="mainContents">
+<div class="borderBox">
+<p>ご注意ください</p>
+<p>メッシュWi-Fi機能が有効になっています。<br/>メッシュ中継機に接続されている端末はこの画面には表示されません。</p>
+</div>
+<h1>接続端末情報</h1>
+
+<h2 class="tglHead">5GHz メッシュフロントホール / eoGW-0000000-5<a href="#tglbox2_1"><span>閉じる</span></a></h2>
+<div id="tglbox2_1">
+<table class="mS">
+<tr><th colspan="2">No.1</th></tr>
+<tr><th>MACアドレス(ホスト名)</th><td>7A:00:00:00:00:01(android-phone)</td></tr>
+<tr><th>コメント</th><td><input type="text" name="comment_1" value="" /><span class="hint">※最大32文字まで</span> <a class="btn">コメント設定</a></td></tr>
+</table>
+<table class="mS">
+<tr><th>電波強度(RSSI)</th><th>通信方式</th><th>帯域幅</th><th>ストリーム数</th><th>ビームフォーミング</th><th>MU-MIMO</th><th>下り速度</th><th>上り速度</th></tr>
+<tr><td>&nbsp;&nbsp;-69dBm</td><td>11ax/Wi-Fi6</td><td>80MHz</td><td>2</td><td>対応</td><td>対応</td><td>216Mbps</td><td>216Mbps</td></tr>
+</table>
+
+<table class="mS">
+<tr><th colspan="2">No.2</th></tr>
+<tr><th>MACアドレス(ホスト名)</th><td>00:00:5E:00:53:02(WORK-PC1234)</td></tr>
+<tr><th>コメント</th><td><input type="text" name="comment_2" value="書斎のノートPC" /><span class="hint">※最大32文字まで</span> <a class="btn">コメント設定</a></td></tr>
+</table>
+<table class="mS">
+<tr><th>電波強度(RSSI)</th><th>通信方式</th><th>帯域幅</th><th>ストリーム数</th><th>ビームフォーミング</th><th>MU-MIMO</th><th>下り速度</th><th>上り速度</th></tr>
+<tr><td>-67dBm</td><td>11ax/Wi-Fi6</td><td>80MHz</td><td>2</td><td>対応</td><td>対応</td><td>432Mbps</td><td>648Mbps</td></tr>
+</table>
+
+<table class="mS">
+<tr><th colspan="2">No.3</th></tr>
+<tr><th>MACアドレス(ホスト名)</th><td>00:00:5E:00:53:03(-)</td></tr>
+<tr><th>コメント</th><td><input type="text" name="comment_3" value="" /><span class="hint">※最大32文字まで</span></td></tr>
+</table>
+<table class="mS">
+<tr><th>電波強度(RSSI)</th><th>通信方式</th><th>帯域幅</th><th>ストリーム数</th><th>ビームフォーミング</th><th>MU-MIMO</th><th>下り速度</th><th>上り速度</th></tr>
+<tr><td>-60dBm</td><td>11ax/Wi-Fi6</td><td>80MHz</td><td>1</td><td>対応</td><td>対応</td><td>432Mbps</td><td>540Mbps</td></tr>
+</table>
+
+<table class="mS">
+<tr><th colspan="2">No.4</th></tr>
+<tr><th>MACアドレス(ホスト名)</th><td>00:00:5E:00:53:05(DMR-XXXX/XX1000)</td></tr>
+</table>
+<table class="mS">
+<tr><th>電波強度(RSSI)</th><th>通信方式</th><th>帯域幅</th><th>ストリーム数</th><th>ビームフォーミング</th><th>MU-MIMO</th><th>下り速度</th><th>上り速度</th></tr>
+<tr><td>-42dBm</td><td>11n/Wi-Fi4</td><td>40MHz</td><td>2</td><td>非対応</td><td>非対応</td><td>300Mbps</td><td>300Mbps</td></tr>
+</table>
+</div>
+
+<h2 class="tglHead">5GHz セカンダリー / eoGW-0000000-5w<a href="#tglbox2_2"><span>閉じる</span></a></h2>
+<div id="tglbox2_2"><p>このSSIDは無効になっています。</p></div>
+
+<h2 class="tglHead">2.4GHz メッシュフロントホール / eoGW-0000000-5<a href="#tglbox2_3"><span>閉じる</span></a></h2>
+<div id="tglbox2_3">
+<table class="mS">
+<tr><th colspan="2">No.1</th></tr>
+<tr><th>MACアドレス(ホスト名)</th><td>00:00:5E:00:53:11(C200)</td></tr>
+</table>
+<table class="mS">
+<tr><th>電波強度(RSSI)</th><th>通信方式</th><th>帯域幅</th><th>ストリーム数</th><th>ビームフォーミング</th><th>MU-MIMO</th><th>下り速度</th><th>上り速度</th></tr>
+<tr><td>-57dBm</td><td>11n/Wi-Fi4</td><td>20MHz</td><td>1</td><td>非対応</td><td>非対応</td><td>6Mbps</td><td>58Mbps</td></tr>
+</table>
+</div>
+
+<h2 class="tglHead">6GHz プライマリー / eoGW-0000000-6<a href="#tglbox2_4"><span>閉じる</span></a></h2>
+<div id="tglbox2_4"><p>このSSIDに接続している端末はありません。</p></div>
+
+<p><a href="./wlanstat">戻る</a></p>
+</div>
+<div id="footer"><div class="copyright">&copy; OPTAGE Inc.</div></div>
+</body>
+</html>

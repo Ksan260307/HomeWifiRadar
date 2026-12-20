@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# ルーターの画面を保存したものには、家の機器の MAC アドレスや認証 ID が入るので入れない
+captures/
+*.local.html
+*.local.txt
+
+.DS_Store
+Thumbs.db
